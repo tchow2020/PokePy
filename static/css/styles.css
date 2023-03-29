@@ -5,6 +5,10 @@ body {
   text-align: center;
 }
 
+.Home{
+  background-color: blue;
+}
+
 .Buscar {
   background-color: red;
   padding: 25px;
